@@ -1,0 +1,5 @@
+---
+# https://github.com/apps/settings
+repository:
+  description: Proxmox Datacenter Manager provides a centralized overview of all your Proxmox VE and Proxmox Backup Server instances.
+  topics: proxmox, tools, container, docker

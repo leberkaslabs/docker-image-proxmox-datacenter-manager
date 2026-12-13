@@ -1,0 +1,17 @@
+---
+services:
+  proxmox-datacenter-manager:
+    build: .
+    platform: linux/amd64
+    container_name: proxmox-datacenter-manager
+    hostname: proxmox-datacenter-manager
+    ports:
+      - 8443:8443
+    environment:
+      PDM_ROOT_PASSWORD: changeme
+    volumes:
+      - ./.docker-compose.d/pdm-etc:/etc/proxmox-datacenter-manager
+      - ./.docker-compose.d/pdm-lib:/var/lib/proxmox-datacenter-manager
+      - ./.docker-compose.d/pdm-log:/var/log/proxmox-datacenter-manager
+    tmpfs:
+      - /run

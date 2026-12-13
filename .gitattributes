@@ -1,0 +1,7 @@
+# Set YAML files to be detected as YAML
+*.yml linguist-detectable=true
+*.yml linguist-language=YAML
+
+# Optional: Force text files to use LF line endings if needed
+# You can add more file types if needed here for consistency
+*.{diff,json,md,patch,py,yml} text eol=lf
